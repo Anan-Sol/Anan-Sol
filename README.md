@@ -1,4 +1,4 @@
-Hi, I'm [Your Name] 👋
+Hi, I'm Ananya 👋
 
 💻 Passionate about Software Development  
 🚀 Currently building beginner projects and improving my problem-solving skills  
