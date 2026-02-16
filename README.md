@@ -1,6 +1,5 @@
 Hi, I'm [Your Name] 👋
 
-🎓 Computer Science Student  
 💻 Passionate about Software Development  
 🚀 Currently building beginner projects and improving my problem-solving skills  
 
